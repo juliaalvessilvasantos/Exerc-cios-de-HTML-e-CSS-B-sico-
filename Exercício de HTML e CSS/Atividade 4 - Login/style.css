@@ -1,0 +1,126 @@
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+
+body {
+
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+
+    /* IMAGEM DE FUNDO */
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.096), rgba(0, 0, 0, 0.137)),
+        url('https://i.pinimg.com/736x/bf/7a/c3/bf7ac3069f6d691836dc80c9ffcba0dd.jpg');
+    
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* CARD */
+
+.card-login {
+
+    background-color: rgba(206, 192, 192, 0.267);
+
+    width: 100%;
+    max-width: 380px;
+
+    padding: 40px;
+
+    border-radius: 16px;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.877);
+
+    text-align: center;
+}
+
+/* TÍTULOS */
+
+.card-login h1 {
+
+    margin-bottom: 12px;
+
+    color: #030303;
+}
+
+.card-login p {
+
+    color: #f89422;
+
+    margin-bottom: 24px;
+}
+
+/* INPUTS */
+
+input {
+
+    width: 100%;
+
+    padding: 14px;
+
+    margin-bottom: 16px;
+
+    border: 1px solid #cccccc;
+
+    border-radius: 8px;
+
+    font-size: 1rem;
+}
+
+/* BOTÕES */
+
+.botao-acao {
+
+    width: 100%;
+
+    border: none;
+
+    padding: 14px;
+
+    border-radius: 8px;
+
+    font-size: 1rem;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    margin-bottom: 12px;
+}
+
+/* BOTÃO PRINCIPAL */
+
+#botao-login-principal {
+
+    background-color: #f89422;
+
+    color: white;
+}
+
+#botao-login-principal:hover {
+
+    background-color: #8f5512;
+}
+
+/* BOTÃO SECUNDÁRIO */
+
+.botao-secundario {
+
+    background-color: #f0c38f;
+}
+
+.botao-secundario:hover {
+
+    background-color: #8f5512;
+}
